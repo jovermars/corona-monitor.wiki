@@ -50,3 +50,10 @@ data centers regarding the handling of your personal data and checks whether ext
 ## When is data shared?
 The execution of the tasks tasks entails that Corona Monitor shares the shared data with other organizations. Agreements are always made and appropriate measures are taken for a reliable, proper and careful exchange of information. Personal data is never provided to third parties for commercial purposes.
 
+## Research
+Corona Monitor supports scientific research. We try to do this as much as possible with anonymous data. If it is necessary to process non-anonymous data, that is, personal data, we ask for permission from the data subject. In all cases, we process as few traceable personal data as possible and the results of the investigation can no longer be traced back to persons.
+
+Contact about your rights
+You have a number of rights, such as the right of inspection and correction. If you want to know which personal data we process about you, you can find this in the Corona Monitor mobile app under settings.
+
+Do you have questions about the GDPR or a complaint? Please contact the Dutch Data Protection Authority by creating a ticket at https://github.com/jovermars/Corona-Monitor/issues
