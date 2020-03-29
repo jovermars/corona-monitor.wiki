@@ -1,6 +1,6 @@
 # Goal
 
-Provide public insights in how and where people experience the Corona epidemic.
+Provides public insights in how and where people experience the Corona epidemic.
 
 # Availability 
 * iOS
