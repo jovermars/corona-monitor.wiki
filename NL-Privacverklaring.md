@@ -54,12 +54,6 @@ De uitvoering van de wettelijke taken/publieke taken kan met zich meebrengen dat
 Corona Monitor ondersteunt wetenschappelijk onderzoek. Wij proberen dit zo veel mogelijk met anonieme gegevens te doen. Mocht het noodzakelijk zijn daarvoor niet-anonieme gegevens, dus persoonsgegevens, te verwerken, dan vragen wij om toestemming van de betrokkene. In alle gevallen geldt dat wij zo min mogelijk herleidbare persoonsgegevens verwerken en dat de resultaten van het onderzoek niet meer te herleiden zijn naar personen.
 
 Contact over uw rechten
-U heeft een aantal rechten, zoals het inzage- en correctierecht. Als u wilt weten welke persoonsgegevens wij van u verwerken, kunt u een inzageverzoek doen. Corona Monitor behandelt uw verzoek binnen 1 maand. Vergeet u niet te identificeren.
+U heeft een aantal rechten, zoals het inzage- en correctierecht. Als u wilt weten welke persoonsgegevens wij van u verwerken, kunt u dit terug vinden in de mobile app van Corona Monitor onder settings.
 
-Doet u een beroep op één of meer van uw privacyrechten, vergeet dan niet een bewijs van uw identiteit mee te sturen. Geldige identiteitsbewijzen zijn bijvoorbeeld een paspoort of rijbewijs. Met de KopieID app maakt u met uw smartphone een veilige kopie van uw identiteitsbewijs. De app is gemaakt door het ministerie van Binnenlandse Zaken en Koninkrijksrelaties. 
-
-U kunt uw verzoek op als volgt bij Corona Monitor indienen
-
-Blijkt dat uw gegevens onjuist, onvolledig of niet relevant zijn? Dan kunt u een aanvullend verzoek doen om uw gegevens te laten wijzigen of aan te vullen.
-  Heeft u vragen over de AVG of een klacht? Neemt u dan contact op met de Autoriteit Persoonsgegevens.
-   Privacyverklaring RIVM (Mei 2018) 3 van 3
+Heeft u vragen over de AVG of een klacht? Neemt u dan contact op met de Autoriteit Persoonsgegevens door een ticket aan te maken op https://github.com/jovermars/Corona-Monitor/issues
