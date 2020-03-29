@@ -47,8 +47,8 @@ verwerken;
 * Corona Monitor maakt afspraken met externe partijen zoals bijvoorbeeld softwareleveranciers en
 datacenters omtrent de omgang met uw persoonsgegevens en controleert of externe partijen deze afspraken nakomen.
 
-## Wanneer worden uw persoonsgegevens gedeeld?
-De uitvoering van de wettelijke taken/publieke taken kan met zich meebrengen dat het RIVM persoonsgegevens deelt met andere organisaties. Dat kan bijvoorbeeld een ministerie, een universiteit of ziekenhuis zijn. Dit gebeurt altijd op basis van een geldige rechtsgrondslag. Ook worden afspraken gemaakt en passende maatregelen getroffen voor een betrouwbare, behoorlijke en zorgvuldige uitwisseling van de persoonsgegevens. Dat geldt ook voor de uitwisseling van persoonsgegevens met andere landen. Persoonsgegevens worden nooit aan derden verstrekt voor commerciële doeleinden.
+## Wanneer worden gegevens gedeeld?
+De uitvoering van de taken taken brengt met zich meebrengen dat Corona Monitor de gedeelde gegevens deelt met andere organisaties. Er worden altijd afspraken gemaakt en passende maatregelen getroffen voor een betrouwbare, behoorlijke en zorgvuldige uitwisseling van de gegeven. Persoonsgegevens worden nooit aan derden verstrekt voor commerciële doeleinden.
 
 ## Wetenschappelijk onderzoek
 Corona Monitor ondersteunt wetenschappelijk onderzoek. Wij proberen dit zo veel mogelijk met anonieme gegevens te doen. Mocht het noodzakelijk zijn daarvoor niet-anonieme gegevens, dus persoonsgegevens, te verwerken, dan vragen wij om toestemming van de betrokkene. In alle gevallen geldt dat wij zo min mogelijk herleidbare persoonsgegevens verwerken en dat de resultaten van het onderzoek niet meer te herleiden zijn naar personen.
