@@ -1,6 +1,6 @@
 # Goal
 
-Provide insights in COVID-19 by million of data poins given daily by people supporting the search to better insights
+Provide public insights in how and where people experience the Corona epidemic.
 
 # Availability 
 * iOS
