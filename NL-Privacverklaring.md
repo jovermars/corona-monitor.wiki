@@ -1,6 +1,8 @@
 # Privacyverklaring Corona Monitor
 
-Privacy gaat over het recht van alle burgers en medewerkers op de bescherming van hun persoonlijke levenssfeer. Voor het realiseren van onze maatschappelijke doelen is gegevensverzameling en -uitwisseling van groot belang. Het beschermen van persoonsgegevens en een rechtmatige gegevensverwerking is een essentieel onderdeel van die gegevensuitwisseling. Omdat de bescherming van persoonsgegevens belangrijk is en een grote bijdrage levert aan het realiseren van ons maatschappelijke doel, heeft het Corona Monitor privacy hoog in het vaandel staan: Wij verwerken persoonsgegevens op een rechtmatige, behoorlijke en transparante manier, conform wet- en regelgeving.
+Privacy gaat over het recht van alle burgers en medewerkers op de bescherming van hun persoonlijke levenssfeer. Voor het realiseren van onze maatschappelijke doelen is gegevensverzameling en -uitwisseling van groot belang. 
+
+Het beschermen van persoonsgegevens en een rechtmatige gegevensverwerking is een essentieel onderdeel van die gegevensuitwisseling. Omdat de bescherming van persoonsgegevens belangrijk is en een grote bijdrage levert aan het realiseren van ons maatschappelijke doel, heeft het Corona Monitor privacy hoog in het vaandel staan: Wij verwerken persoonsgegevens op een rechtmatige, behoorlijke en transparante manier, conform wet- en regelgeving.
 
 Corona Monitor gebruikt gegevens die mensen rechtstreeks of via professionals uit het veld met ons delen; vrijwillig, omdat het - bijvoorbeeld in de vorm van wetenschappelijk onderzoek of door het bijhouden van registers - in het belang is van onze nationale en soms ook de internationale volksgezondheid en van onze leefomgeving.
 
@@ -33,29 +35,24 @@ Corona Monitor hanteert een aantal uitgangspunten bij de verwerking van persoons
 
 Uitgangspunten
 Wettelijke grondslag
-Het RIVM verwerkt persoonsgegevens wanneer er een wettelijke grondslag is om ze te mogen verwerken, bijvoorbeeld op basis van toestemming. Daarbij zorgen wij ervoor dat persoonsgegevens alleen verwerkt worden voor het specifieke doel waarvoor ze verzameld zijn.
-Met zo min mogelijk gegevens
-Het RIVM verwerkt niet méér persoonsgegevens dan noodzakelijk is. Als het kan, verwerken wij minder of geen persoonsgegevens.
-Inbreuk op privacy zo klein mogelijk
-Het RIVM zorgt ervoor dat de inbreuk op de privacy niet te zwaar is voor het doel dat het verzamelen van de gegevens dient. Daarbij kiezen wij voor verwerking van persoonsgegevens die de minste inbreuk op uw privacy veroorzaken wanneer er een keuze is tussen meerdere persoonsgegevens om hetzelfde doel te bereiken.
-Bewaren zolang noodzakelijk is
-Bij het RIVM bewaren wij uw persoonsgegevens:
+Corona Monitor verwerkt persoonsgegevens op basis van Persoonlijke toestemming. Daarbij zorgen wij ervoor dat persoonsgegevens alleen verwerkt worden voor het specifieke doel waarvoor ze verzameld zijn met zo min mogelijk gegevens.
+
+Corona Monitor verwerkt niet méér persoonsgegevens dan noodzakelijk is. Als het kan, verwerken wij minder of geen persoonsgegevens.
+
+Om inbreuk op privacy zo klein mogelijk zorgt Corona Monitor ervoor dat de inbreuk op de privacy niet te zwaar is voor het doel dat het verzamelen van de gegevens dient. Daarbij kiezen wij voor verwerking van persoonsgegevens die de minste inbreuk op uw privacy veroorzaken wanneer er een keuze is tussen meerdere persoonsgegevens om hetzelfde doel te bereiken en bewaren zolang noodzakelijk is, namelijk:
 • zolang als het nodig is voor het doel waarvoor ze verzameld zijn;
-• op grond van de Archiefwet is vereist, en
-• niet langer dan wettelijk is toegestaan.
+
 Maatregelen
 Betrouwbaarheid, integriteit en vertrouwelijkheid
-Het RIVM neemt maatregelen voor een betrouwbare, behoorlijke en zorgvuldige omgang met persoonsgegevens:
-• Persoonsgegevens worden vertrouwelijk behandeld. Dat wil zeggen dat het RIVM zorgt dat
+Corona Monitor neemt maatregelen voor een betrouwbare, behoorlijke en zorgvuldige omgang met persoonsgegevens:
+• Persoonsgegevens worden vertrouwelijk behandeld. Dat wil zeggen dat het Corona Monitor zorgt dat
 alleen personen met de juiste bevoegdheden én een geheimhoudingsplicht uw gegevens kunnen
 verwerken;
-• Persoonsgegevens zijn passend beveiligd. Wij volgen daarbij de voorschriften en standaarden
-van de Rijksoverheid voor informatiebeveiliging;
-• Het RIVM maakt afspraken met externe partijen zoals bijvoorbeeld softwareleveranciers en
+• Persoonsgegevens zijn passend beveiligd. 
+• Corona Monitor maakt afspraken met externe partijen zoals bijvoorbeeld softwareleveranciers en
 datacenters omtrent de omgang met uw persoonsgegevens en controleert of externe partijen deze afspraken nakomen.
-  Privacyverklaring RIVM (Mei 2018) 2 van 3
 
-Wanneer worden uw persoonsgegevens gedeeld?
+## Wanneer worden uw persoonsgegevens gedeeld?
 De uitvoering van de wettelijke taken/publieke taken kan met zich meebrengen dat het RIVM persoonsgegevens deelt met andere organisaties. Dat kan bijvoorbeeld een ministerie, een universiteit of ziekenhuis zijn. Dit gebeurt altijd op basis van een geldige rechtsgrondslag. Ook worden afspraken gemaakt en passende maatregelen getroffen voor een betrouwbare, behoorlijke en zorgvuldige uitwisseling van de persoonsgegevens. Dat geldt ook voor de uitwisseling van persoonsgegevens met andere landen. Persoonsgegevens worden nooit aan derden verstrekt voor commerciële doeleinden.
 Wetenschappelijk onderzoek
 Het RIVM doet veel wetenschappelijk onderzoek. Wij proberen dit zo veel mogelijk met anonieme gegevens te doen. Mocht het noodzakelijk zijn daarvoor niet-anonieme gegevens, dus persoonsgegevens, te verwerken, dan vragen wij om toestemming van de betrokkene. In alle gevallen geldt dat wij zo min mogelijk herleidbare persoonsgegevens verwerken en dat de resultaten van het onderzoek niet meer te herleiden zijn naar personen.
